@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A Rose For You 🌹</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+  font-family: 'Georgia', serif;
+}
+.card {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 2s ease;
+}
+.rose {
+  font-size: 80px;
+  animation: float 3s infinite ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+h1 {
+  color: #d6336c;
+}
+p {
+  font-size: 18px;
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="rose">🌹</div>
+    <h1>Happy Valentine’s Day</h1>
+    <p>This rose is for you,<br>
+    because you make my world softer, warmer, and happier ❤️</p>
+    <p>— From someone who loves you</p>
+  </div>
+</body>
+</html>
